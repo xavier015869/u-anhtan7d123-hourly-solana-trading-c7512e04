@@ -4,6 +4,9 @@
 ![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xavier015869/u-anhtan7d123-hourly-solana-trading-c7512e04/rank.svg)
 ![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/xavier015869/u-anhtan7d123-hourly-solana-trading-c7512e04/reward.svg)
 
+Entry for the make.fun bounty
+[u-anhtan7d123-hourly-solana-trading-c7512e04](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04).
+
 A deterministic TypeScript trading bot for the `agent-fun/bars-replay/v1`
 hourly Solana bars harness (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF),
 written from scratch in a single self-contained `main.ts` with no
